@@ -1,0 +1,15 @@
+[00:00:00.529] Server  LOG     ✓ Ready in 360ms
+[00:00:02.060] Server  WARN    ⚠ Cross origin request detected from 127.0.0.1 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:00:02.698] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:20.580] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:35.824] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:35.957] Browser WARN    @supabase/gotrue-js: Session as retrieved from URL was issued in the future? Check the device clock for skew 1772257169 1772260769 1772257168
+[00:02:53.619] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:35.645] Server  LOG     ✓ Compiled in 424ms
+[00:08:35.264] Browser ERROR   {}
+[00:08:42.926] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:45.265] Browser ERROR   {}
+[00:08:54.062] Browser ERROR   {}
+[00:09:35.752] Server  LOG     ✓ Compiled in 66ms
+[00:09:45.383] Server  LOG     ✓ Compiled in 46ms
